@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "74406d62",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "4bea98f1",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "background_background": "classic",
+          "background_image": {
+            "url": "/uploads/2026/03/Sec-bg.png",
+            "id": 489,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "background_overlay_background": "classic",
+          "background_overlay_color": "#000000",
+          "background_overlay_opacity": {
+            "unit": "px",
+            "size": 0.75,
+            "sizes": []
+          },
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "70",
+            "right": "10",
+            "bottom": "70",
+            "left": "10",
+            "isLinked": false
+          },
+          "__globals__": {
+            "background_overlay_color": ""
+          }
+        },
+        "elements": [
+          {
+            "id": "d0428f9",
+            "elType": "widget",
+            "settings": {
+              "heading_text_align": "center",
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "heading_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_line_height_mobile": {
+                "unit": "em",
+                "size": 1.5,
+                "sizes": []
+              },
+              "__globals__": {
+                "heading_color": "globals/colors?id=c7b49d4"
+              }
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "ce632a9",
+            "elType": "widget",
+            "settings": {
+              "align": "center",
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "title_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              },
+              "title_typography_font_weight": "800",
+              "__globals__": {
+                "title_color": "globals/colors?id=c7b49d4"
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "7f771aa",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "56b717e",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "background_background": "classic",
+          "background_image": {
+            "url": "/uploads/2026/03/welcome-bg.png",
+            "id": 324,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "background_position": "center center",
+          "background_attachment": "fixed",
+          "background_repeat": "no-repeat",
+          "background_size": "cover",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "20",
+            "bottom": "30",
+            "left": "20",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "b41984e",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_align_items": "center",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "44a4eb4",
+                "elType": "widget",
+                "settings": {
+                  "text": "100% Verified Client Reviews",
+                  "icon_align": "",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "50",
+                    "bottom": "50",
+                    "left": "50",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "12",
+                    "right": "30",
+                    "bottom": "12",
+                    "left": "30",
+                    "isLinked": false
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=c7b49d4",
+                    "background_color": "globals/colors?id=0ae7237",
+                    "button_background_hover_color": "globals/colors?id=0ae7237",
+                    "background_color_b": "globals/colors?id=0ae7237"
+                  },
+                  "link": {
+                    "url": "",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "4829cba",
+                "elType": "widget",
+                "settings": {
+                  "title": "See Why Clients Love Us!",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "__globals__": {
+                    "title_color": "globals/colors?id=3c39074"
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "7091af2",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 38,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "997ed0d",
+                    "elType": "widget",
+                    "settings": {
+                      "image": {
+                        "url": "/uploads/2026/03/review-badge.png",
+                        "id": 810,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "image_size": "full"
+                    },
+                    "elements": [],
+                    "widgetType": "image"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "d75db1f",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "flex_direction": "row"
+                },
+                "elements": [
+                  {
+                    "id": "3cf8d46",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "13ba939",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "73c0838",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "3301ca9",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>I always have a great experience here! My stylist has such a fun and amazing personality \u2013 super easy to talk to and always makes me feel comfortable. She\u2019s not just great at doing hair, she\u2019s also just a really cool person overall. Highly recommend!</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "9b493d8",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Abdi",
+                              "description_text": "Service: Two Strand Twist",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "ac4bc46",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "75df97d",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "dcbed8f",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "e8aa0ef",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>What a lovely quiet shop, quality in her work shines thru, will be coming back. Very kind and can handle anything.</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "ecd4624",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Deshawn",
+                              "description_text": "Service: Two Strand Twist",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "04994c6",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "0e893ab",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "36fcf61",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "ab797cf",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>So much more than I expected I absolutely love my hair. Fadila was recommended to me from a friend and I can say I am more than satisfied with her work</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "b07b09b",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Juliya",
+                              "description_text": "Service: Two Strand Twist",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "4f1b283",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "flex_direction": "row"
+                },
+                "elements": [
+                  {
+                    "id": "aa653c7",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "2ce9cbb",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "0bbb912",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "963cec9",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>I had such a great experience here! their service went above and beyond my expectations. I truly appreciate how they took care of every detail. Highly recommend to anyone</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "6423d9c",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "4bdihakim",
+                              "description_text": "Service: Two Strand Twist",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "3468b94",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "be735c1",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "3b25f39",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "b6cd949",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>She continues to execute every time I come to get my hair done. I love her so much thank you FADI and yes I will be back soon !</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "5ad39a4",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Shabazz",
+                              "description_text": "Service: Single Braids",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "e4bbcb8",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "cd37a98",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "27b6f07",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "34714be",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>The salon area is absolutely beautiful and comforting. She was so sweet and gentle. Pricing is so reasonable. I WILL be booking again! She is so quick I couldn\u2019t believe it. Look at these parts, look at my hair \ud83d\ude0d</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "bd4be4e",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Anissa",
+                              "description_text": "Service: 18 inch Boba knot less",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "65d94f5",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "flex_direction": "row"
+                },
+                "elements": [
+                  {
+                    "id": "5d4e901",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "a1efd0a",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "a3b7acb",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "0b920be",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>She welcomed me and my children into her shop the environment was clean and calm my kids did a good job sitting though my hair appointment she did it quick and simple no issues good vibes. Thanks</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "8e8e319",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Khadijah",
+                              "description_text": "Service: Cornrows for under a wig and crochet",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "3dc35e4",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "750f177",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "fc9ab6b",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "141fdb1",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>She was super nice and did an amazing job on my hair and I love how sweet she was too and I love the way my hair turned out too</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "2e9f4e2",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Naidalynne",
+                              "description_text": "Service: 16 inch Goddess braids",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "6e6f3fe",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "1b2bf9f",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "c7d10a2",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "c67243e",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>I loved the experience with Fadi, she's a very fast and efficient braider. Very neat and tidy and did excellent job with the picture of the hairstyle you want. Lots of compliments already. Would greatly recommend her!\u00a0</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "b7ddcbb",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Maureen",
+                              "description_text": "Service: 18 inch Boba knot less",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "0a3bafe",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "flex_direction": "row"
+                },
+                "elements": [
+                  {
+                    "id": "a9c13e4",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "519d5a4",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "0b1ab04",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "4109a2f",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>Fadi is a fast and efficient braider. My hair came out gorgeous and very neatly done. She braids very soft, making the process essentially painless. Book her for your next style- you will not regret it!</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "05ed575",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Imani",
+                              "description_text": "Service: 18\" Box Braids",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "4ed0d2f",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "78bf705",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "67b71b6",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "f02a5e0",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>The atmosphere was really nice, and the service was fast. Fadi was very attentive and professional. I really love how my hair turned out and I will definitely see her again!</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "7ccb941",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Amanda",
+                              "description_text": "Service: 18\" Senegalese Twist ",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "5a55427",
+                    "elType": "container",
+                    "settings": {
+                      "content_width": "full",
+                      "padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "35359de",
+                        "elType": "container",
+                        "settings": {
+                          "flex_direction": "column",
+                          "content_width": "full",
+                          "background_background": "classic",
+                          "border_radius": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "5",
+                            "bottom": "5",
+                            "left": "5",
+                            "isLinked": true
+                          },
+                          "padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                          },
+                          "__globals__": {
+                            "background_color": "globals/colors?id=c7b49d4"
+                          }
+                        },
+                        "elements": [
+                          {
+                            "id": "addafa4",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon.png",
+                                "id": 543,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "image_size": "full",
+                              "align": "start"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                          },
+                          {
+                            "id": "822462a",
+                            "elType": "widget",
+                            "settings": {
+                              "editor": "<p>Fadi is very fast and efficient, welcoming atmosphere, very gorgeous hairdo and reasonable pricing. Certainly recommend \ud83c\udf38 will be back for all braiding needs!!</p>",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Inter",
+                              "typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "typography_font_weight": "400",
+                              "typography_line_height": {
+                                "unit": "px",
+                                "size": 30,
+                                "sizes": []
+                              },
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-15",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "text_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                          },
+                          {
+                            "id": "2deb84b",
+                            "elType": "widget",
+                            "settings": {
+                              "image": {
+                                "url": "/uploads/2026/03/review-icon1.png",
+                                "id": 822,
+                                "size": "",
+                                "alt": "",
+                                "source": "library"
+                              },
+                              "title_text": "Mary",
+                              "description_text": "Service: Hair wash, Feed in braids",
+                              "position": "left",
+                              "content_vertical_alignment": "middle",
+                              "text_align": "start",
+                              "image_space": {
+                                "unit": "px",
+                                "size": 0,
+                                "sizes": []
+                              },
+                              "title_bottom_space": {
+                                "unit": "px",
+                                "size": 2,
+                                "sizes": []
+                              },
+                              "image_size": {
+                                "unit": "%",
+                                "size": 17,
+                                "sizes": []
+                              },
+                              "title_typography_typography": "custom",
+                              "title_typography_font_family": "Inter",
+                              "title_typography_font_size": {
+                                "unit": "px",
+                                "size": 16,
+                                "sizes": []
+                              },
+                              "title_typography_font_weight": "600",
+                              "description_typography_typography": "custom",
+                              "description_typography_font_family": "Inter",
+                              "description_typography_font_size": {
+                                "unit": "px",
+                                "size": 14,
+                                "sizes": []
+                              },
+                              "description_typography_font_weight": "500",
+                              "description_color": "#7A7A7A",
+                              "_margin": {
+                                "unit": "px",
+                                "top": "-25",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "_padding": {
+                                "unit": "px",
+                                "top": "0",
+                                "right": "0",
+                                "bottom": "0",
+                                "left": "0",
+                                "isLinked": false
+                              },
+                              "__globals__": {
+                                "title_color": "globals/colors?id=3c39074"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "image-box"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "a6fdbec",
+                "elType": "widget",
+                "settings": {
+                  "text": "Read All Review",
+                  "icon_align": "",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "50",
+                    "bottom": "50",
+                    "left": "50",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "12",
+                    "right": "30",
+                    "bottom": "12",
+                    "left": "30",
+                    "isLinked": false
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=c7b49d4",
+                    "background_color": "globals/colors?id=0ae7237",
+                    "button_background_hover_color": "globals/colors?id=0ae7237",
+                    "background_color_b": "globals/colors?id=0ae7237"
+                  },
+                  "link": {
+                    "url": "https://booksy.com/en-us/1189639_fadila-fashion-hair-braiding_braids-locs_134619_minneapolis?do=invite&_branch_match_id=1521897614038283074&utm_medium=profile_share_from_profile&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVd3MqtSxxdgtLMUiyrytKTUstKsrMS49PKsovL04tsnXOKMrPTQUANCAcwDwAAAA%3D",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

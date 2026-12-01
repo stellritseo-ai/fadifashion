@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "34af2795",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "11eedade",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "background_background": "classic",
+          "background_image": {
+            "url": "/uploads/2026/03/Sec-bg.png",
+            "id": 489,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "background_overlay_background": "classic",
+          "background_overlay_color": "#000000",
+          "background_overlay_opacity": {
+            "unit": "px",
+            "size": 0.75,
+            "sizes": []
+          },
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "70",
+            "right": "10",
+            "bottom": "70",
+            "left": "10",
+            "isLinked": false
+          },
+          "__globals__": {
+            "background_overlay_color": ""
+          }
+        },
+        "elements": [
+          {
+            "id": "334b9d47",
+            "elType": "widget",
+            "settings": {
+              "heading_text_align": "center",
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "heading_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_line_height_mobile": {
+                "unit": "em",
+                "size": 1.5,
+                "sizes": []
+              },
+              "__globals__": {
+                "heading_color": "globals/colors?id=c7b49d4"
+              }
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "6d191b20",
+            "elType": "widget",
+            "settings": {
+              "align": "center",
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "title_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              },
+              "title_typography_font_weight": "800",
+              "__globals__": {
+                "title_color": "globals/colors?id=c7b49d4"
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "b1ffd9c",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "8f2930f",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F2F0",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "40",
+            "right": "30",
+            "bottom": "40",
+            "left": "30",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "7402fb9",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 64
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "f482a82",
+                "elType": "widget",
+                "settings": {
+                  "title": "Our Story: Fadi Fashion ",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "65ac940",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">Welcome to\u00a0<strong>Fadi Fashion</strong>, where hair artistry meets heart. Founded and operated by\u00a0<strong>Fadila</strong>, a passionate hair braiding specialist with\u00a0<strong>six years of professional experience</strong>, our salon was built on a simple belief: every client deserves to look and feel their absolute best.</p><p class=\"ds-markdown-paragraph\">Located at\u00a0<strong>800 W 98th St. in Bloomington, Minnesota</strong>, Fadi Fashion has become a trusted destination for authentic African hair braiding and modern styling. What started as Fadila's dream to share her cultural heritage and technical skills has grown into a welcoming space where clients from all backgrounds come to experience top-tier braiding artistry.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "37876be",
+                "elType": "widget",
+                "settings": {
+                  "text": "Book A Service",
+                  "link": {
+                    "url": "tel:(612) 290-4578",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "15",
+                    "right": "35",
+                    "bottom": "15",
+                    "left": "35",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=461a4ad",
+                    "button_background_hover_color": ""
+                  },
+                  "_margin_mobile": {
+                    "unit": "px",
+                    "top": "-63",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "44d5c2f",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "e043c22",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "id": 706,
+                    "url": "/uploads/2026/03/1772826023256.jpg",
+                    "alt": "",
+                    "source": "library",
+                    "size": ""
+                  },
+                  "image_size": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 75,
+                    "sizes": []
+                  },
+                  "space": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "image_border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "motion_fx_motion_fx_scrolling": "yes",
+                  "motion_fx_translateY_effect": "yes",
+                  "motion_fx_translateY_direction": "negative",
+                  "motion_fx_translateY_affectedRange": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": {
+                      "start": 44,
+                      "end": 65
+                    }
+                  },
+                  "align": "end",
+                  "align_mobile": "center",
+                  "width_mobile": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "motion_fx_devices": [
+                    "desktop",
+                    "tablet"
+                  ],
+                  "sticky_on": [
+                    "desktop",
+                    "tablet"
+                  ]
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "b63875d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "665310d",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F2F0",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "40",
+            "right": "30",
+            "bottom": "40",
+            "left": "30",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "background_image": {
+            "url": "/uploads/2026/03/welcome-bg.png",
+            "id": 324,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          }
+        },
+        "elements": [
+          {
+            "id": "ecd2177",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 100
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "297a34b",
+                "elType": "widget",
+                "settings": {
+                  "title": "Meet Fadila \u2013 Owner & Lead Stylist",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  },
+                  "align": "center"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "c760a94",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">At the heart of Fadi Fashion is\u00a0<strong>Fadila</strong>, a dedicated stylist who treats every client like family. With six years of hands-on experience, Fadila has mastered the full spectrum of braiding techniques\u2014from timeless cornrows to trending knotless styles.</p><p class=\"ds-markdown-paragraph\">She believes that great hair styling is about more than technique; it's about listening. Fadila takes the time to understand your vision, offer honest advice, and deliver results that exceed expectations. Her gentle touch, attention to detail, and commitment to cleanliness have earned her a loyal clientele who travel from across a\u00a0<strong>45-mile radius</strong>\u00a0just to sit in her chair.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center",
+                  "align": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "d4c9317",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "0728ab0",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F2F0",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "40",
+            "right": "30",
+            "bottom": "40",
+            "left": "30",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "ce6c38c",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 100
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "cb26840",
+                "elType": "widget",
+                "settings": {
+                  "title": "Our Promise to You",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  },
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "d037b7b",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\"><strong>At Fadi Fashion, we don't just style hair\u2014we build relationships. Here's what you can expect every time you visit:</strong></p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Professional Excellence:</strong>\u00a0Our team stays up-to-date on the latest trends and techniques, so you always leave with a fresh, modern look.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Honest Service:</strong>\u00a0We believe in transparent pricing and never push unnecessary services. Your trust matters to us.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Clean &amp; Comfortable Environment:</strong>\u00a0Your health and safety are our priority. We maintain a spotless salon so you can relax and enjoy your experience.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Flexible Booking:</strong>\u00a0Life is busy. That's why we offer online appointments and can often accommodate bookings as early as\u00a0<strong>one hour before</strong>\u00a0your desired style.</p></li></ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center",
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "addc27d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "b265e90",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F2F0",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "40",
+            "right": "30",
+            "bottom": "40",
+            "left": "30",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "background_image": {
+            "url": "/uploads/2026/03/welcome-bg.png",
+            "id": 324,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          }
+        },
+        "elements": [
+          {
+            "id": "bec9e75",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 50
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "eef2b2c",
+                "elType": "widget",
+                "settings": {
+                  "title": "Our Services",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  },
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "ee79213",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">We specialize in all kinds of hair braiding for both\u00a0<strong>men and women</strong>, including:</p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Traditional African Hair Braiding:</strong>\u00a0Cornrows, stitch braids, and more</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Trendy Protective Styles:</strong>\u00a0Knotless braids, box braids, Senegalese twists</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Dreadlocks:</strong>\u00a0Maintenance and new installations</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Hair Extensions:</strong>\u00a0Application, professional coloring, and safe removal</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Finishing Touches:</strong>\u00a0Haircuts, styling, and\u00a0<strong>henna artistry</strong></p></li></ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center",
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "76b7763",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 50
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "cc971b4",
+                "elType": "widget",
+                "settings": {
+                  "title": "Serving Our Community",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  },
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "1316fb7",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">We are proud to serve clients in\u00a0Bloomington\u00a0and the surrounding areas, traveling up to\u00a045 miles\u00a0to bring beautiful braids to our community. Whether you're a busy professional, a student, or a senior on a fixed income, you'll find a warm welcome and fair prices at Fadi Fashion.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center",
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "732daf9",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "3371fdb",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F2F0",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "40",
+            "right": "30",
+            "bottom": "40",
+            "left": "30",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "4885951",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 100
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "c3b1c5a",
+                "elType": "widget",
+                "settings": {
+                  "title": "Visit Us Today",
+                  "__globals__": {
+                    "typography_typography": "",
+                    "title_color": "globals/colors?id=0ae7237"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                  },
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "c873aa5",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">Experience the Fadi Fashion difference for yourself.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udccd Address: </strong>800 W 98th St. Bloomington, MN 55420</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Phone:</strong>\u00a0<a href=\"tel:(612) 290-4578\">(612) 290-4578</a><br /><strong>\ud83d\udce7 Email:</strong>\u00a0<a href=\"mailto:fadihairbraiding@gmail.com\">fadihairbraiding@gmail.com</a></p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udd52 Business Hours: </strong>Monday \u2013 Saturday: 9:30 AM \u2013 8:30 PM<br /><em>Sunday: Closed</em></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": ""
+                  },
+                  "text_color": "#000000",
+                  "align_mobile": "center",
+                  "align": "start"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

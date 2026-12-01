@@ -1,0 +1,940 @@
+[
+  {
+    "id": "e8567f8",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_align_items": "center",
+      "background_background": "classic",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=c7b49d4"
+      }
+    },
+    "elements": [
+      {
+        "id": "ee20ac7",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "background_background": "classic",
+          "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "__globals__": {
+            "background_color": ""
+          },
+          "background_color": "#CF00A4"
+        },
+        "elements": [
+          {
+            "id": "8a00931",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_gap": {
+                "column": "15",
+                "row": "15",
+                "isLinked": false,
+                "unit": "px",
+                "size": 15
+              },
+              "padding": {
+                "unit": "px",
+                "top": "45",
+                "right": "45",
+                "bottom": "5",
+                "left": "45",
+                "isLinked": false
+              },
+              "padding_mobile": {
+                "unit": "px",
+                "top": "15",
+                "right": "15",
+                "bottom": "15",
+                "left": "15",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "ba9e149",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "8bc3226",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Trusted Stylists. The Look You Want.",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "f6eb1af",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>At Fadi Fashion, you can trust that your hair will be styled by professionals who know exactly how to give you the look you want. With 6 years of experience, owner Fadila specializes in African hair braiding and modern styles for both men and women. We proudly serve clients within a 45-mile radius of Bloomington, Minnesota.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 32,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  },
+                  {
+                    "id": "15e31a4",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "We Accept",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_text_decoration": "underline",
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-21",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "c16168f",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Cash, Zelle, Cash App Taptap</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "800",
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-9",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  },
+                  {
+                    "id": "6b07d21",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Extra Charge: Cash App 2%, Taptap 5%</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 16,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-32",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "_padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "da72261",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 35,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "9f25893",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Menu",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "0908c2d",
+                    "elType": "widget",
+                    "settings": {
+                      "icon_list": [
+                        {
+                          "text": "African hair braiding",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "a216f3c",
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          }
+                        },
+                        {
+                          "text": "Applying hair extensions",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "58ead63"
+                        },
+                        {
+                          "text": "hair extension coloring",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "a3653e1"
+                        },
+                        {
+                          "text": "haircut",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "3378cfd"
+                        },
+                        {
+                          "text": "hair styling",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "0920b78"
+                        },
+                        {
+                          "text": "Many More\u2026",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "63b0bad"
+                        }
+                      ],
+                      "icon_typography_typography": "custom",
+                      "icon_typography_font_family": "Inter",
+                      "icon_typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "icon_typography_font_weight": "500",
+                      "icon_typography_text_transform": "capitalize",
+                      "icon_typography_line_height": {
+                        "unit": "px",
+                        "size": 32,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon-list"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "d5b0d4a",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 35,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "b9b1c5a",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Quick Links",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "7964aed",
+                    "elType": "widget",
+                    "settings": {
+                      "icon_list": [
+                        {
+                          "text": "Home",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "a216f3c",
+                          "link": {
+                            "url": "/",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          }
+                        },
+                        {
+                          "text": "About Us",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/about-us",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "58ead63"
+                        },
+                        {
+                          "text": "Services",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/services",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "a3653e1"
+                        },
+                        {
+                          "text": "Gallery",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/gallery",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "e99892b"
+                        },
+                        {
+                          "text": "review",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/reviews",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "9c4c732"
+                        },
+                        {
+                          "text": "contact",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/contact-us",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "3378cfd"
+                        },
+                        {
+                          "text": "Book An Appointment",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "/booking",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "0920b78"
+                        }
+                      ],
+                      "icon_typography_typography": "custom",
+                      "icon_typography_font_family": "Inter",
+                      "icon_typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "icon_typography_font_weight": "500",
+                      "icon_typography_text_transform": "capitalize",
+                      "icon_typography_line_height": {
+                        "unit": "px",
+                        "size": 32,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon-list"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "4639267",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "36abab5",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Contact Us",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "3917668",
+                    "elType": "widget",
+                    "settings": {
+                      "icon_list": [
+                        {
+                          "text": "Owner Name :- Fadila",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "a216f3c"
+                        },
+                        {
+                          "text": "Fadi Fashion",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "#",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "58ead63"
+                        },
+                        {
+                          "text": "(612) 290-4578",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "tel: (612) 290-4578",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "a3653e1"
+                        },
+                        {
+                          "text": "fadihairbraiding@gmail.com",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "mailto:fadihairbraiding@gmail.com",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "e99892b"
+                        },
+                        {
+                          "text": "Minnesota USA 55420",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "link": {
+                            "url": "#",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          },
+                          "_id": "3378cfd"
+                        }
+                      ],
+                      "icon_typography_typography": "custom",
+                      "icon_typography_font_family": "Inter",
+                      "icon_typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "icon_typography_font_weight": "500",
+                      "icon_typography_text_transform": "capitalize",
+                      "icon_typography_line_height": {
+                        "unit": "px",
+                        "size": 32,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon-list"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "a4468b0",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "width_mobile": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              }
+            },
+            "elements": [
+              {
+                "id": "d3a6df3",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width_mobile": {
+                    "unit": "%",
+                    "size": 86.277
+                  },
+                  "margin": {
+                    "unit": "px",
+                    "top": "-20",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "45",
+                    "bottom": "0",
+                    "left": "45",
+                    "isLinked": false
+                  },
+                  "padding_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "15",
+                    "bottom": "0",
+                    "left": "15",
+                    "isLinked": false
+                  },
+                  "_flex_size": "none",
+                  "_element_width_mobile": "initial",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "14addd8",
+                    "elType": "widget",
+                    "settings": {
+                      "view": "inline",
+                      "icon_list": [
+                        {
+                          "text": "African hair braiding Bloomington MN ",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "6114f1d"
+                        },
+                        {
+                          "text": "Knotless braids near me",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "77d0a5b"
+                        },
+                        {
+                          "text": "Box braids salon Minnesota",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "bc4584f"
+                        },
+                        {
+                          "text": "hair styling near me",
+                          "selected_icon": {
+                            "value": "",
+                            "library": ""
+                          },
+                          "_id": "361a281"
+                        }
+                      ],
+                      "space_between": {
+                        "unit": "em",
+                        "size": 5,
+                        "sizes": []
+                      },
+                      "space_between_tablet": {
+                        "unit": "em",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "space_between_mobile": {
+                        "unit": "em",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "icon_typography_typography": "custom",
+                      "icon_typography_font_family": "Inter",
+                      "icon_typography_font_size": {
+                        "unit": "px",
+                        "size": 17,
+                        "sizes": []
+                      },
+                      "icon_typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "icon_typography_font_weight": "500",
+                      "icon_typography_text_transform": "capitalize",
+                      "icon_typography_text_decoration": "underline",
+                      "icon_typography_line_height_mobile": {
+                        "unit": "em",
+                        "size": 2,
+                        "sizes": []
+                      },
+                      "text_shadow_text_shadow_type": "yes",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=c7b49d4"
+                      },
+                      "_element_width_mobile": "initial",
+                      "_element_custom_width_mobile": {
+                        "unit": "%",
+                        "size": 100
+                      },
+                      "_flex_size": "none",
+                      "_element_width": "initial",
+                      "_element_custom_width": {
+                        "unit": "%",
+                        "size": 100
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon-list"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "fa17370",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "50",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": false
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "45",
+                    "bottom": "10",
+                    "left": "45",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": ""
+                  },
+                  "background_color": "#8B006F"
+                },
+                "elements": [
+                  {
+                    "id": "3e1394a",
+                    "elType": "widget",
+                    "settings": {
+                      "shortcode": "Copyright \u00a9 [hfe_current_year] [hfe_site_title] | Powered by: StellR IT LLC",
+                      "link": {
+                        "url": "https://stellrit.com/",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      },
+                      "align": "center",
+                      "caption_typography_typography": "custom",
+                      "caption_typography_font_family": "Inter",
+                      "caption_typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                      },
+                      "caption_typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 11,
+                        "sizes": []
+                      },
+                      "caption_typography_font_weight": "400",
+                      "__globals__": {
+                        "title_color": "globals/colors?id=c7b49d4"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "copyright"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

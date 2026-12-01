@@ -1,0 +1,407 @@
+/* Core Liquid Glass (GPU-accelerated frosted glass preserving specular rim shadows without heavy SVG feTurbulence lag) */
+.liquid-glass {
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  transform: translateZ(0);
+  box-shadow:
+    0 30px 30px rgba(0, 0, 0, 0.1),
+    inset 0 0 20px rgba(0, 0, 0, 0.1),
+    inset 3px 3px 2px -2px rgba(255, 255, 255, 0.8),
+    inset -3px -3px 2px -2px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* GTranslate flags_name switcher styling (matching WordPress gtranslate fn.js) */
+.gtranslate_wrapper {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1;
+}
+
+.gtranslate_wrapper a.glink {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.gtranslate_wrapper a.glink:hover {
+  opacity: 0.85;
+}
+
+.gtranslate_wrapper a.glink.gt-current-lang {
+  font-weight: 700;
+}
+
+.gtranslate_wrapper a.glink img {
+  width: 24px;
+  height: 18px;
+  vertical-align: middle;
+  margin-right: 5px;
+  display: inline-block;
+  border-radius: 2px;
+  object-fit: cover;
+}
+
+.gtranslate_wrapper a.glink span {
+  font-size: 15px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* Hide Google Translate toolbar if loaded */
+div.skiptranslate,
+#google_translate_element2,
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+  margin: 0;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.site-main {
+  width: 100%;
+  max-width: 100% !important;
+  margin: 0;
+  padding: 0 !important;
+}
+
+/* Ensure Font Awesome 5 icons work smoothly with Elementor & ElementsKit */
+.elementor-icon-list-icon i,
+.elementor-icon i,
+.elementor-button-icon i,
+.ekit_social_media i {
+  display: inline-block;
+  line-height: 1;
+}
+
+/* ElementsKit Nav Menu React active & mobile drawer support */
+.ekit-wid-con .elementskit-navbar-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ekit-wid-con .elementskit-menu-container.active {
+  left: 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+.ekit-wid-con .elementskit-menu-overlay.active {
+  visibility: visible;
+  opacity: 0.5;
+}
+
+/* Swiper / Carousel styling matching Elementor Pro */
+.elementor-widget.e-widget-swiper,
+.elementor-widget.e-widget-swiper > .elementor-widget-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.elementor-widget-image-carousel .swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.elementor-widget-image-carousel .swiper-slide figure {
+  margin: 0;
+}
+
+.elementor-widget-image-carousel .swiper-slide-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.elementor-widget-n-carousel .e-n-carousel {
+  position: relative;
+  width: 100%;
+  display: block;
+  overflow: hidden;
+}
+
+.elementor-widget-n-carousel .swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.elementor-widget-n-carousel .swiper-slide {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.elementor-widget-n-carousel .swiper-slide > .e-con,
+.elementor-widget-n-carousel .swiper-slide .elementor-widget-flip-box,
+.elementor-widget-n-carousel .swiper-slide .elementor-widget-flip-box > .elementor-widget-container {
+  width: 100%;
+  height: 100%;
+}
+
+.elementor-widget-n-carousel .elementor-swiper-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.85);
+  color: #b30f91;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.elementor-widget-n-carousel .elementor-swiper-button:hover {
+  background: #b30f91;
+  color: #ffffff;
+}
+
+.elementor-widget-n-carousel .elementor-swiper-button-prev {
+  left: 10px;
+}
+
+.elementor-widget-n-carousel .elementor-swiper-button-next {
+  right: 10px;
+}
+
+.elementor-widget-n-carousel .swiper-pagination {
+  position: relative;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.elementor-widget-n-carousel .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #cccccc;
+  opacity: 1;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+
+.elementor-widget-n-carousel .swiper-pagination-bullet-active {
+  background: #b30f91;
+}
+
+/* Flip Box exact box-sizing preservation */
+.elementor-flip-box__layer__overlay {
+  box-sizing: border-box;
+}
+
+/* Justified Gallery (matching Elementor Pro e-gallery justified layout) */
+.fadi-justified-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.fadi-justified-row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.fadi-justified-item {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: #f3f3f3;
+  cursor: pointer;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+
+.fadi-justified-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.fadi-justified-item:hover img {
+  transform: scale(1.06);
+}
+
+.fadi-justified-item .elementor-gallery-item__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.fadi-justified-item:hover .elementor-gallery-item__overlay {
+  opacity: 1;
+}
+
+/* Native <dialog> Gallery Lightbox (Modern Web Guidance accessible modal) */
+dialog.fadi-lightbox {
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: 92vw;
+  max-height: 92vh;
+  overflow: visible;
+  margin: auto;
+  color: #ffffff;
+}
+
+dialog.fadi-lightbox:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.fadi-lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.88);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.fadi-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fadi-lightbox-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 90vw;
+  max-height: 88vh;
+}
+
+.fadi-lightbox-img {
+  max-width: 85vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  display: block;
+}
+
+.fadi-lightbox-btn {
+  position: fixed;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  z-index: 2;
+}
+
+.fadi-lightbox-btn:hover {
+  background: #b30f91;
+}
+
+.fadi-lightbox-close {
+  top: 20px;
+  right: 20px;
+}
+
+.fadi-lightbox-prev {
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.fadi-lightbox-next {
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.fadi-lightbox-counter {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Video widget 9:16 hosted HTML5 player */
+.elementor-widget-video .elementor-wrapper.elementor-open-inline {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.elementor-widget-video.elementor-aspect-ratio-916 .elementor-wrapper {
+  aspect-ratio: 9 / 16;
+}
+
+.elementor-widget-video .elementor-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Contact Form accessible status messages */
+.elementor-form .elementor-message {
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.elementor-form .elementor-message-success {
+  background-color: #e9f7ef;
+  color: #1e7e34;
+  border: 1px solid #c3e6cb;
+}
+
+.elementor-form .elementor-message-danger {
+  background-color: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+}
+
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}

@@ -1,0 +1,768 @@
+/* =========================================================
+   Premium Booking Popup + Contact Inquiry Form
+   Brand: magenta #B30F91 / deep #8A0B71 / gold #C49231 / Inter
+   ========================================================= */
+
+:root {
+  --fadi-primary: #b30f91;
+  --fadi-primary-deep: #7d0a66;
+  --fadi-gold: #c49231;
+  --fadi-ink: #291e1a;
+  --fadi-muted: #6b6470;
+  --fadi-line: #e7dfe9;
+  --fadi-soft: #faf5fb;
+  --fadi-danger: #c62828;
+}
+
+/* ---------- Modal shell ---------- */
+dialog.fadi-booking-modal {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fadi-ink);
+  width: min(760px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  overflow: visible;
+  font-family: 'Inter', sans-serif;
+}
+
+dialog.fadi-booking-modal:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.fadi-booking-modal::backdrop {
+  background: radial-gradient(circle at 30% 20%, rgba(179, 15, 145, 0.35), rgba(15, 5, 18, 0.82));
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.fadi-booking-modal[open] {
+  animation: fadi-modal-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+dialog.fadi-booking-modal[open]::backdrop {
+  animation: fadi-backdrop-in 0.32s ease;
+}
+
+@keyframes fadi-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fadi-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fadi-modal-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 32px);
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow:
+    0 40px 90px -20px rgba(60, 5, 50, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+/* ---------- Header ---------- */
+.fadi-modal-header {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 26px 28px 24px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 90% -20%, rgba(196, 146, 49, 0.55), transparent 55%),
+    linear-gradient(135deg, var(--fadi-primary) 0%, var(--fadi-primary-deep) 100%);
+  flex-shrink: 0;
+}
+
+.fadi-modal-header::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--fadi-gold), rgba(255, 255, 255, 0.6), var(--fadi-gold));
+}
+
+.fadi-modal-header-main {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.fadi-modal-thumb {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+  background: #fff;
+}
+
+.fadi-modal-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fadi-modal-thumb--logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.fadi-modal-thumb--logo img {
+  object-fit: contain;
+}
+
+.fadi-modal-title-group {
+  min-width: 0;
+}
+
+.fadi-modal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffe9b8;
+}
+
+.fadi-modal-eyebrow i {
+  font-size: 11px;
+}
+
+.fadi-eyebrow--dark {
+  color: var(--fadi-primary);
+}
+
+.fadi-modal-title {
+  margin: 6px 0 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.fadi-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.fadi-modal-price-pill {
+  display: inline-flex;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--fadi-primary);
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.fadi-modal-hours {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.fadi-modal-close {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.fadi-modal-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* ---------- Body ---------- */
+.fadi-modal-body {
+  padding: 26px 28px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: linear-gradient(180deg, #fff 0%, var(--fadi-soft) 100%);
+}
+
+/* ---------- Form (shared with Contact page) ---------- */
+.fadi-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 18px;
+}
+
+.fadi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.fadi-field--full {
+  grid-column: 1 / -1;
+}
+
+.fadi-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--fadi-ink);
+  letter-spacing: 0.01em;
+}
+
+.fadi-req {
+  color: var(--fadi-primary);
+}
+
+.fadi-opt {
+  font-weight: 500;
+  color: var(--fadi-muted);
+}
+
+.fadi-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.fadi-input-icon {
+  position: absolute;
+  left: 15px;
+  font-size: 14px;
+  color: var(--fadi-primary);
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.fadi-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px 12px 42px;
+  font: inherit;
+  font-family: 'Inter', sans-serif;
+  font-size: max(1rem, 15px);
+  font-weight: 500;
+  color: var(--fadi-ink);
+  background: #fff;
+  border: 1.5px solid var(--fadi-line);
+  border-radius: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.fadi-input::placeholder {
+  color: #a79eaa;
+  font-weight: 400;
+}
+
+.fadi-input:hover {
+  border-color: #d4c3d9;
+}
+
+.fadi-input:focus-visible {
+  outline: none;
+  border-color: var(--fadi-primary);
+  box-shadow: 0 0 0 4px rgba(179, 15, 145, 0.14);
+}
+
+.fadi-input.is-invalid,
+.fadi-input[aria-invalid='true'] {
+  border-color: var(--fadi-danger);
+  background: #fff8f8;
+}
+
+.fadi-input.is-invalid:focus-visible {
+  box-shadow: 0 0 0 4px rgba(198, 40, 40, 0.14);
+}
+
+.fadi-textarea {
+  padding: 14px 16px;
+  min-height: 104px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.fadi-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
+.fadi-select-chevron {
+  position: absolute;
+  right: 16px;
+  font-size: 12px;
+  color: var(--fadi-muted);
+  pointer-events: none;
+}
+
+input[type='date'].fadi-input {
+  min-height: 50px;
+}
+
+.fadi-field-error {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--fadi-danger);
+}
+
+/* ---------- Footer / Actions ---------- */
+.fadi-modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--fadi-line);
+}
+
+.fadi-modal-trust {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--fadi-muted);
+}
+
+.fadi-modal-trust i {
+  width: 18px;
+  color: var(--fadi-primary);
+}
+
+.fadi-modal-trust a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.fadi-modal-trust a:hover {
+  color: var(--fadi-primary);
+}
+
+.fadi-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.fadi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 28px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.fadi-btn--primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--fadi-primary), var(--fadi-primary-deep));
+  box-shadow: 0 12px 24px -8px rgba(179, 15, 145, 0.6);
+}
+
+.fadi-btn--primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px -8px rgba(179, 15, 145, 0.7);
+}
+
+.fadi-btn--primary:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.fadi-btn--secondary {
+  color: var(--fadi-primary);
+  background: #fff;
+  border-color: var(--fadi-primary);
+}
+
+.fadi-btn--secondary:hover {
+  background: var(--fadi-primary);
+  color: #fff;
+}
+
+.fadi-btn--ghost {
+  color: var(--fadi-muted);
+  background: transparent;
+  border-color: var(--fadi-line);
+}
+
+.fadi-btn--ghost:hover {
+  color: var(--fadi-ink);
+  border-color: #cdbfd2;
+  background: #fff;
+}
+
+.fadi-btn:focus-visible,
+.fadi-modal-close:focus-visible {
+  outline: 3px solid var(--fadi-gold);
+  outline-offset: 2px;
+}
+
+/* ---------- Success state ---------- */
+.fadi-modal-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 6px 0 2px;
+}
+
+.fadi-modal-success-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 30px;
+  color: #fff;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2fb36b, #1b8f4f);
+  box-shadow: 0 14px 28px -8px rgba(27, 143, 79, 0.55);
+  animation: fadi-pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+@keyframes fadi-pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.fadi-modal-success-heading {
+  margin: 0 0 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--fadi-ink);
+}
+
+.fadi-modal-success-sub {
+  max-width: 520px;
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--fadi-muted);
+}
+
+.fadi-modal-summary {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 6px 18px;
+  text-align: left;
+  background: #fff;
+  border: 1px solid var(--fadi-line);
+  border-radius: 14px;
+}
+
+.fadi-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 12px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--fadi-line);
+}
+
+.fadi-summary-row:last-child {
+  border-bottom: 0;
+}
+
+.fadi-summary-row span {
+  color: var(--fadi-muted);
+  flex-shrink: 0;
+}
+
+.fadi-summary-row strong {
+  text-align: right;
+  color: var(--fadi-ink);
+  overflow-wrap: anywhere;
+}
+
+.fadi-modal-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* ---------- Contact Us inquiry card ---------- */
+.elementor-element-fadicf01 {
+  --display: flex;
+  --flex-direction: column;
+  --align-items: center;
+  --width: 98%;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+  width: 98%;
+  margin: 30px 0 0;
+}
+
+.elementor-element-fadicf02,
+.elementor-element-fadicf02 > .elementor-widget-container {
+  width: 100%;
+}
+
+.fadi-contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 24px 60px -24px rgba(125, 10, 102, 0.35);
+}
+
+.fadi-contact-intro {
+  padding: 40px 36px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(196, 146, 49, 0.18), transparent 55%),
+    linear-gradient(160deg, #fdf3fb 0%, #f7e6f4 100%);
+}
+
+.fadi-contact-heading {
+  margin: 10px 0 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 800;
+  color: var(--fadi-ink);
+}
+
+.fadi-contact-sub {
+  margin: 0 0 26px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--fadi-muted);
+}
+
+.fadi-contact-points {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fadi-contact-points li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fadi-contact-points li > i {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: #fff;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--fadi-primary), var(--fadi-primary-deep));
+  box-shadow: 0 8px 16px -6px rgba(179, 15, 145, 0.55);
+}
+
+.fadi-contact-points li > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--fadi-ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.fadi-contact-points strong {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fadi-primary);
+}
+
+.fadi-contact-points a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fadi-contact-points a:hover {
+  color: var(--fadi-primary);
+}
+
+.fadi-contact-formwrap {
+  padding: 40px 36px;
+}
+
+.fadi-contact-actions {
+  margin-top: 22px;
+  justify-content: flex-end;
+}
+
+.fadi-contact-success {
+  padding: 30px 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .fadi-contact-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  dialog.fadi-booking-modal {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 16px);
+  }
+
+  .fadi-modal-shell {
+    max-height: calc(100dvh - 16px);
+    border-radius: 18px;
+  }
+
+  .fadi-modal-header {
+    padding: 20px 18px 18px;
+  }
+
+  .fadi-modal-thumb {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+  }
+
+  .fadi-modal-title {
+    font-size: 20px;
+  }
+
+  .fadi-modal-body {
+    padding: 20px 18px;
+  }
+
+  .fadi-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .fadi-modal-footer,
+  .fadi-modal-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .fadi-btn {
+    width: 100%;
+  }
+
+  .fadi-contact-intro,
+  .fadi-contact-formwrap {
+    padding: 28px 20px;
+  }
+
+  .fadi-contact-heading {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.fadi-booking-modal[open],
+  dialog.fadi-booking-modal[open]::backdrop,
+  .fadi-modal-success-icon {
+    animation: none;
+  }
+
+  .fadi-btn,
+  .fadi-modal-close {
+    transition: none;
+  }
+}
+
+/* ---------- Spam honeypot + submit error ---------- */
+.fadi-hp {
+  position: absolute !important;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.fadi-form-alert {
+  margin-top: 18px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8e1b1b;
+  background: #fdecea;
+  border: 1px solid #f5c6cb;
+  border-radius: 10px;
+}
